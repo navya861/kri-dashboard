@@ -1,15 +1,19 @@
 # 📊 KRI Dashboard
 
-A modern, interactive Key Risk Indicator (KRI) Dashboard built using Python 3.12 and Streamlit.
+An interactive **Key Risk Indicator (KRI) Dashboard** built with **Python 3.12** and **Streamlit** for monitoring, analyzing, and visualizing organizational risk metrics.
+
+## 🚀 Live Demo
+
+**https://kri-dashboard-6tdqgdkfzmkcm9nvksvipa.streamlit.app/**
 
 ## Features
 
-- 📈 Interactive KPIs
-- 📊 Dynamic Charts
-- 📉 Trend Analysis
-- 🔍 Data Filtering
-- 📂 CSV & Excel Support
-- 🎨 Modern Responsive UI
+- 📈 Interactive KPI Cards
+- 📊 Dynamic Charts & Visualizations
+- 📉 Risk Trend Analysis
+- 🔍 Search & Filtering
+- 📂 CSV/Excel Data Support
+- 📱 Responsive Dashboard
 - ⚡ Fast Performance
 
 ## Tech Stack
@@ -39,50 +43,27 @@ kri-dashboard/
 
 ## Installation
 
-Clone the repository
-
 ```bash
 git clone https://github.com/navya861/kri-dashboard.git
-```
-
-Go to the project
-
-```bash
 cd kri-dashboard
-```
 
-Create virtual environment
-
-```bash
 python -m venv venv
-```
 
-Activate
-
-Windows
-
-```bash
+# Windows
 venv\Scripts\activate
-```
 
-Install dependencies
-
-```bash
 pip install -r requirements.txt
-```
 
-Run
-
-```bash
 streamlit run app.py
 ```
 
 ## Deployment
 
-This application is deployed on Streamlit Community Cloud.
+The application is deployed on **Streamlit Community Cloud**.
 
-Every push to the **main** branch automatically redeploys the latest version.
+Live Application:
+https://kri-dashboard-6tdqgdkfzmkcm9nvksvipa.streamlit.app/
 
----
+## Author
 
-Developed using Python 3.12 ❤️
+**Navya Mendiratta**
