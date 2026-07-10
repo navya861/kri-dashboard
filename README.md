@@ -1,24 +1,16 @@
 # 📊 KRI Dashboard
 
-An interactive Key Risk Indicator (KRI) Dashboard built using **Python 3.12**, **Streamlit**, **Plotly**, and **Pandas**.
-
-## 🚀 Live Demo
-
-https://kpi-dashboard-fvfdhhknpefj4bqdxgn45u.streamlit.app/
-
----
+A modern, interactive Key Risk Indicator (KRI) Dashboard built using Python 3.12 and Streamlit.
 
 ## Features
 
-- 📈 Interactive KPI & KRI Dashboard
-- 📊 Dynamic Charts & Visualizations
-- 📂 CSV / Excel Data Upload
-- 🔍 Filtering & Search
-- 📥 Export Reports
-- 🌙 Responsive Modern UI
+- 📈 Interactive KPIs
+- 📊 Dynamic Charts
+- 📉 Trend Analysis
+- 🔍 Data Filtering
+- 📂 CSV & Excel Support
+- 🎨 Modern Responsive UI
 - ⚡ Fast Performance
-
----
 
 ## Tech Stack
 
@@ -27,9 +19,6 @@ https://kpi-dashboard-fvfdhhknpefj4bqdxgn45u.streamlit.app/
 - Pandas
 - Plotly
 - NumPy
-- OpenPyXL
-
----
 
 ## Project Structure
 
@@ -42,15 +31,11 @@ kri-dashboard/
 ├── pages/
 ├── tests/
 ├── utils/
-│
 ├── app.py
-├── config.py
 ├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
-
----
 
 ## Installation
 
@@ -60,7 +45,7 @@ Clone the repository
 git clone https://github.com/navya861/kri-dashboard.git
 ```
 
-Move inside project
+Go to the project
 
 ```bash
 cd kri-dashboard
@@ -72,7 +57,7 @@ Create virtual environment
 python -m venv venv
 ```
 
-Activate it
+Activate
 
 Windows
 
@@ -86,28 +71,18 @@ Install dependencies
 pip install -r requirements.txt
 ```
 
-Run locally
+Run
 
 ```bash
 streamlit run app.py
 ```
 
----
-
 ## Deployment
 
-The application is deployed using **Streamlit Community Cloud**.
+This application is deployed on Streamlit Community Cloud.
 
-Every push to the **main** branch automatically updates the live application.
-
----
-
-## Live Application
-
-https://kpi-dashboard-fvfdhhknpefj4bqdxgn45u.streamlit.app/
+Every push to the **main** branch automatically redeploys the latest version.
 
 ---
 
-## License
-
-MIT License
+Developed using Python 3.12 ❤️
